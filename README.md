@@ -1,8 +1,5 @@
-<h1 align="center"> Isabella West </h1>
+# Isabella West 
 
 ## About Me 
 
-🌌 I am in my second year of BSc Physics
-
-
-💻 I'm currently developing Python and scientific software skills through projects and internship work
+I am in my third year of BSc Physics at the University of Exeter. 
